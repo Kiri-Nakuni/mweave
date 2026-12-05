@@ -71,3 +71,8 @@ CWEB の UTF-8 対応。
 - Pascal コードの中（文字列・コメントの外）に生のマルチバイト文字を書いた場合。Pascal として不正なので放置。
 - 索引の並びはバイト順（UTF-8 なのでコードポイント順）。五十音順ではない。
 - UTF-8 前提。EUC-JP / Shift_JIS は考えていない。
+
+## ライセンス
+
+このリポジトリのファイル（mweave.ch, build.sh など）は [MIT-0](LICENSE) です。
+重ねる元の `weave.web` は Knuth の、`weave.ch` は TeX Live の条件に従います。
