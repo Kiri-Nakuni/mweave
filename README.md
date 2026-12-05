@@ -1,6 +1,7 @@
 # mweave
 
 TeX Live (web2c) の WEAVE を、UTF-8 のマルチバイト文字（日本語など）に対応させる change ファイルです。
+TANGLE 側は [mtangle](https://github.com/Kiri-Nakuni/mtangle) を使ってください。
 
 ## 使い方
 
